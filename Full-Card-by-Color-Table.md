@@ -21,9 +21,9 @@
 | Viscous Nasal Goo      | Blood Rage              | Frostbite              | 
 | Berzerkers Call        | Viper Strike            | Static Remnant         | 
 | Duel                   | Venomous Gale           | Thundergods Wrath      | 
-| Kracken Shell          | Divided We Stand        | Enchant                | 
+| Kracken Shell          | Divided We Stand        | Verdant Refuge         | 
 | Nature's Guise         | No Accident             | Holy Persuasion        | 
-| Shapeshift             | Mercenary Exiles        | March of the Machines  | 
+| Savage Wolf            | Mercenary Exiles        | March of the Machines  | 
 | Empower                | Oglodi Catapult         | Ignite                 | 
 | Aphotic Shield         | Hellbear Crippler       | Mystic Flare           | 
 | Allseeing One's Favor  | Stonehall Elite         | Chain Frost            | 
