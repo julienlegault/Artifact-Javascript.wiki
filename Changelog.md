@@ -24,6 +24,21 @@ Buying Time
 
 Emissary of the Quorum
 
+# Changed Signature Cards:
+
+Ball Lightning -> Static Remnant: Summon a copy of a non-hero unit. [cost 4]
+
+Eclipse -> Moon Glaves: Modify allied heroes with +5 cleave. (TODO 'cleave equal to their attack') [cost 6]
+
+Enrage -> Overpower: Choose an allied agility hero and an enemy. They fight. [cost 5]
+
+Hand of God -> Holy Persuasion: Choose an allied intelligence hero in any lane. Move all allied creeps from all lanes into that lane. [cost 6]
+
+Roseleaf Druid -> Nature's Guise: Modify a strength hero with "Before the action phase disarm this hero's attackers" [cost 5]
+
+Slow Venom -> Venomous Gale (currently siege units): Modify a unit with "Before the action phase deal 2 piercing damage to this unit" (Currently is "Summon two oglodi catapults) [cost 4]
+
+Echo Slam -> Enchant Totem: Give a strength hero +8 attack for this turn. [cost 4]
 
 # Color Changes:
 
